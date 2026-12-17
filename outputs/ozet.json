@@ -1,0 +1,20 @@
+{
+  "toplam_kayit": 6500.0,
+  "ort_cozum_saat": 14.3,
+  "sla_ihlal_orani_yuzde": 21.8,
+  "yeniden_acilma_orani_yuzde": 5.8,
+  "yanlis_yonlendirme_orani_yuzde": 16.0,
+  "toplam_efor_saat": 3224.0,
+  "kapsanan_ay": 10.8,
+  "ml_dogruluk": 0.958,
+  "ml_macro_f1": 0.955,
+  "manuel_ilk_atama_dogruluk": 0.852,
+  "yanlis_yonlendirme_ek_gecikme_saat": 6.1,
+  "yillik_tasarruf_saat": 1085,
+  "yillik_tasarruf_fte": 0.66,
+  "hizli_kazanimlar": [
+    "Yetki & Erişim Talebi",
+    "Şifre Sıfırlama & Hesap Kilidi",
+    "Yazılım Kurulum Talebi"
+  ]
+}
