@@ -10,6 +10,9 @@ Bir üretim tesisinin BT service desk sürecini **veriyle analiz eden**, darboğ
 
 ![Otomasyon puanı](outputs/grafik_otomasyon_puani.png)
 
+> **Hızlı bakış:** Yönetim panosunu görmek için [`outputs/dashboard.html`](outputs/dashboard.html) dosyasını indirip
+> tarayıcıda açın; tüm tablo ve formüller [`outputs/ITSM_Otomasyon_Analizi.xlsx`](outputs/ITSM_Otomasyon_Analizi.xlsx) içinde.
+
 ## Sonuçlar (6.500 kayıt, ~11 ay)
 
 | Bulgu | Değer |
